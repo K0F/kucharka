@@ -1,0 +1,510 @@
+DATUM	 JIDLOSEBOU
+3.8.1998	PIZZA	veèeøe
+4.8.1998	špenát,uzenné maso, bramborovı knedlík	veèeøe
+5.8.1998	brambory francouzské, okurka	veèeøe
+6.8.1998	kuøe grilované, nádivka	veèeøe
+7.8.1998	polévka hovìzí kudrnková asijská	veèeøe
+17.8.1998	rizoto, zelenina	veèeøe
+18.8.1998	maso hovìzí, kaparová omáèka, knedlík	veèeøe
+19.8.1998	salát tlaèenkovı	oslava
+31.8.1998	karbanátek, brambory	veèeøe
+1.9.1998	sır smaenı, brambory	veèeøe
+2.9.1998	polévka droïová	veèeøe
+3.9.1998	PIZZA	veèeøe
+4.9.1998	rybí karbanátky, brambory	veèeøe
+5.9.1998	maso vepøové, smetanová omáèka, knedlík	veèeøe
+6.9.1998	kuøe, nudle, ananas (KRYŠTOF)	obìd
+6.9.1998	salát MIXED španìlskı	veèeøe
+7.9.1998	klobása, brambory	veèeøe
+8.9.1998	ryba na páøe, sır, brambory, tatarka	veèeøe
+9.9.1998	tìstoviny zapeèené, obloha	veèeøe
+10.9.1998	hamburger, chleba, zelenina	veèeøe
+12.9.1998	hospoda dle vlastního vıbìru	obìd
+13.9.1998	maso-uzennı jazyk, brambory, obloha	oslava
+14.9.1998	knedlík švestkovı, tvaroch	veèeøe
+15.9.1998	špagety milánské	veèeøe
+16.9.1998	maso tøí barev, obloha	oslava
+17.9.1998	lunchelot, brambory	veèeøe
+18.9.1998	maso krùtí-prsa, hranolky, tatarská omáèka, obloha	oslava
+19.9.1998	polévka kudrnková kuøecí asijská	obìd
+19.9.1998	ryba - uzenné makrely, bramborová kaše	veèeøe
+20.9.1998	tìstoviny-fleky zapeèené se špenátem	obìd
+20.9.1998	salát MIXED španìlskı	veèeøe
+21.9.1998	párek, bramborová kaše	veèeøe
+22.9.1998	maso vepøové, omáèka se šalvìjí, knedlík	veèeøe
+23.9.1998	studená	veèeøe
+24.9.1998	knedlík s mìruòkami, tvaroch	veèeøe
+25.9.1998	PIZZA	veèeøe
+26.9.1998	studené jídlo-vıprava, vılet	obìd
+26.9.1998	maso vepøové-øízek obalovanı, salát bramborovı	veèeøe
+27.9.1998	špagety milánské	veèeøe
+27.9.1998	zavináè+kuøecí kokteil	veèeøe
+28.9.1998	kukuøice vaøená, salát	veèeøe
+29.9.1998	polévka bramborová	veèeøe
+30.9.1998	chlupatı knedlík, zelí	veèeøe
+1.10.1998	polévka droïová	veèeøe
+2.10.1998	párek, chleba, hoøèice nebo keèup	veèeøe
+3.10.1998	maso hovìzí-guláš, knedlík	veèeøe
+4.10.1998	tìstoviny-nudle zapeèené se ampiony	veèeøe
+5.10.1998	tìstoviny zapeèené	veèeøe
+6.10.1998	maso vepøové-segedinskı guláš, knedlík	veèeøe
+7.10.1998	ryba zapeèená s brambory	veèeøe
+8.10.1998	polévka bramborová	veèeøe
+9.10.1998	špagety milánské	veèeøe
+10.10.1998	studené jídlo-vıprava, vılet	obìd
+10.10.1998	vnitønosti-kuøecí aludky, kaparová omáèka, knedlík	veèeøe
+11.10.1998	kuøe, nudle, ananas (Malvína)	obìd
+11.10.1998	knedlík s vejci	veèeøe
+12.10.1998	smaenı sır, brambory	veèeøe
+13.10.1998	brambory s èesnekovou omáèkou	veèeøe
+14.10.1998	ryba-smaené filé prsty, brambory, tatarská omáèka	veèeøe
+21.10.1998	maso CHINA, rıe	veèeøe
+22.10.1998	polévka dršková, chleba	veèeøe
+23.10.1998	tìstoviny-nudle zapeèené se špenátem 	veèeøe
+25.10.1998	PIZZA mexická	veèeøe
+26.10.1998	párek, bramborová kaše	veèeøe
+27.10.1998	maso vepøové-segedinskı guláš, knedlík 	veèeøe
+28.10.1998	kuøe, nudle, ananas (Jáchym) 	veèeøe
+31.10.1998	polévka bramborová	obìd
+31.10.1998	špekové knedlíky	veèeøe
+1.11.1998	PIZZA šunková	obìd
+1.11.1998	ryba moøská pøírodnì, brambor, tatarská omáèka	veèeøe
+8.11.1998	vepøovı øízek, brambor	veèeøe
+9.11.1998	špagety milánské	veèeøe
+10.11.1998	maso vepøové uzenné, špenát, bramborovı knedlík	obìd
+11.11.1998	mrkev dušená na vínì, brambor	veèeøe
+12.11.1998	krùtí rolka po burgundsku, brambor	oslava
+13.11.1998	maso hovìzí-roštìnky, svíèková omáèka, knedlík	veèeøe
+14.11.1998	omeleta vajeèná	obìd
+14.11.1998	sekaná, brambory	veèeøe
+15.11.1998	ryba, brambory (Dejvice) 	oslava
+15.11.1998	chleba zapeèenı-toust, obloha	veèeøe
+16.11.1998	maso vepøové-øízek v tìstíèku, bramborová kaše	veèeøe
+17.11.1998	párek, bramborová kaše	veèeøe
+18.11.1998	studená veèeøe	veèeøe
+19.11.1998	fazolky na smetanì, brambor 	veèeøe
+20.11.1998	knedlík špekovı plnìnı, cibulka, špenát	veèeøe
+21.11.1998	kuøe, nudle, ananas (Kryštof)	obìd
+21.11.1998	chleba zapeèenı-toust	veèeøe
+22.11.1998	ryba moøská pøírodnì, brambor, tatarská omáèka	obìd
+22.11.1998	hamburger, brambor	veèeøe
+23.11.1998	PIZZA šunková	veèeøe
+24.11.1998	maso vepøové-øízek smaenı, bramborovı salát	veèeøe
+25.11.1998	hovìzí maso-ragú, knedlík	veèeøe
+26.11.1998	polévka gulášová	veèeøe
+27.11.1998	tìstoviny.TRICOLORE, cikánská omáèka, sır	veèeøe
+28.11.1998	polévka pórková	obìd
+28.11.1998	chlebíèky obloené	oslava
+29.11.1998	buøtguláš	obìd
+29.11.1998	buøtguláš	veèeøe
+30.11.1998	sır smaenı, brambory	veèeøe
+1.12.1998	hospodì dle vlastního vıbìru	veèeøe
+2.12.1998	klobása vinná, brambory	veèeøe
+3.12.1998	maso CHINA, rıe	oslava
+4.12.1998	párek, èoèka	veèeøe
+5.12.1998	maso vepøové, tìstoviny, sır	obìd
+5.12.1998	MIKULÁŠ	oslava
+6.12.1998	maso krùtí-roláda burgundská, brambory	oslava
+6.12.1998	polévka bramborová	veèeøe
+7.12.1998	ryba-karbanátky, brambor	veèeøe
+8.12.1998	knedlík špekovı, špenát	veèeøe
+9.12.1998	maso hovìzí.roštìnky na šalvìji, knedlík	veèeøe
+10.12.1998	toust zapékanı chléb, zelenina	veèeøe
+11.12.1998	hamburger, bramborovı salát	veèeøe
+12.12.1998	salát bramborovı	obìd
+12.12.1998	PIZZA	veèeøe
+13.12.1998	hospoda dle vıbìru (KFC)	obìd
+13.12.1998	maso vepøové-segedínskı guláš, knedlík	veèeøe
+14.12.1998	karbanátky, brambor, tatarská omáèka	veèeøe
+15.12.1998	tìstoviny-fleky, cikánská omáèka	veèeøe
+16.12.1998	hamburger, rıe alírská s èoèkou	veèeøe
+17.12.1998	párek, bramborová kaše	veèeøe
+18.12.1998	kuøe, nádivka	veèeøe
+19.12.1998	chléb arabskı, plnìnı masem a zeleninou	veèeøe
+20.12.1998	polévka gulášová	obìd
+20.12.1998	HEMENEX	veèeøe
+21.12.1998	maso vepøové, omáèka smetanová, knedlík	veèeøe
+22.12.1998	špagety	milánské	veèeøe
+23.12.1998	studená veèeøe	veèeøe
+24.12.1998	kapr smaenı, vánoèní bramborovı salát	oslava
+25.12.1998	maso vepøové-uzennı jazyk, brambor (u Majky)	oslava
+26.12.1998	husa, zelí, knedlík (u Marcely)	oslava
+27.12.1998	kapr smaenı, vánoèní bramborovı salát	obìd
+27.12.1998	rohlík zapeèenı	veèeøe
+28.12.1998	HEMENEX	veèeøe
+29.12.1998	hospoda dle vlastního vıbìru (KFC)	obìd
+29.12.1998	polévka èesneková	veèeøe
+30.12.1998	špekovı knedlík, špenát	veèeøe
+31.12.1998	silvestrovské menu	oslava
+1.1.1999	uzené maso, èoèka	oslava
+2.1.1999	špagety	milánské	obìd
+2.1.1999	vepøové maso, burgundská omáèka, brambory	veèeøe
+3.1.1999	kuøe, nudle, ananas	obìd
+3.1.1999	polévka dršková	veèeøe
+4.1.1999	maso-øízek vepøovı holandskı, bramborová kaše	veèeøe
+5.1.1999	chleba zapeèenı v MV, zelenina salát	veèeøe
+6.1.1999	ryba na páøe, sır, brambory, tatarka	veèeøe
+7.1.1999	salát MIXED, španìlskı	veèeøe
+8.1.1999	kuøe na paprice, knedlík	veèeøe
+9.1.1999	chlebíèky obloené	veèeøe
+10.1.1999	brambory s máslem	veèeøe
+10.1.1999	maso a rye	veèeøe 
+11.1.1999	maso vepøové-pøírodní øízek se sırem, hranolky a tatarská  omáèka	oslava
+12.1.1999	špekovı knedlík, zelí	veèeøe
+13.1.1999	fazolky na smetanì, brambor	veèeøe
+14.1.1999	ryba-smaené prsty, bramborová kaše, zelenina salát	veèeøe
+15.1.1999	PIZZA šunková	veèeøe
+16.1.1999	polévka hrachová	obìd
+16.1.1999	hovìzí maso, ampionová omáèka, knedlík	veèeøe
+17.1.1999	klobása, brambory	obìd
+17.1.1999	holandské karbanátky, chleba, obloha	veèeøe
+18.1.1999	kuøe alla baant, zelí, knedlík	veèeøe
+19.1.1999	šunkofleky	veèeøe
+20.1.1999	hamburger	veèeøe
+21.1.1999	polévka gulášová	veèeøe
+22.1.1999	rybí karbanátky, brambory	veèeøe
+23.1.1999	maso uzené, brambor, obloha	obìd
+23.1.1999	studená veèeøe	veèeøe
+24.1.1999	èevabèièi alla Malvína, brambor, obloha	obìd
+24.1.1999	vepøová kotleta na Curi, bramboráèky	veèeøe
+25.1.1999	cikánská peèenì, bramborovı knedlík, špenát	veèeøe
+26.1.1999	rizoto, okurka	veèeøe
+27.1.1999	párek, chleba	veèeøe
+28.1.1999	sekaná, bramborová kaše	veèeøe
+29.1.1999	kuøecí maso na Madrasském curi, obloha	veèeøe
+30.1.1999	maso hovìzí-guláš, knedlík	obìd
+30.1.1999	polévka bramborová	veèeøe
+31.1.1999	kuøe, nudle, ananas (Malvína)	obìd
+31.1.1999	toust zapékanı chléb, zelenina	veèeøe
+1.2.1999	párek, bramborová kaše	veèeøe
+3.2.1999	vepøové maso, kaparová omáèka, maso 	obìd
+3.2.1999	ryba moøská zapeèená s vejcem, chleb, zeleninovy salat	veèeøe
+5.2.1999	karbanátek, brambory	veèeøe
+6.2.1999	PIZZA	obìd
+6.2.1999	nudle zapeèené se špenátem	veèeøe
+7.2.1999	bramboráky	veèeøe
+7.2.1999	smaenı sır, brambory	obìd
+9.2.1999	maso CHINA, rıe	obìd
+9.2.1999	špekové knedlíky, špenát	veèeøe
+11.2.1999	klobása vinná-šnek, brambory	veèeøe
+12.2.1999	kuøe medailonky, obloha, chleba	veèeøe
+13.2.1999	fazolky na smetanì, brambory	veèeøe
+16.2.1999	maso hovìzí-guláš, knedlíky	veèeøe
+15.2.1999	hamburger	veèeøe 
+17.2.1999	rizoto		veèeøe
+18.2.1999	ryba uzenná, brambory	veèeøe
+20.2.1999	PIZZA šunková	obìd
+20.2.1999	tìstoviny-Tortelloni e spinaci	veèeøe
+21.2.1999	pizza šunková	obìd
+21.2.1999	masové kulièky, bramborovı salát	veèeøe
+22.2.1999	špagety milánské	veèeøe
+15.2.1999	salát MIXED, španìlskı	veèeøe
+23.2.1999	hovìzí maso, ampionová omáèka, knedlíky	veèeøe
+25.2.1999	polévka èoèková	veèeøe
+26.2.1999	sekaná, bramborovı salát	veèeøe
+27.2.1999	maso CHINA, rıe	obìd
+27.2.1999	špekové knedlíky, špenát	veèeøe
+28.2.1999	maso vepøové-naloené, nudle rıové	obìd
+1.3.1999	maso kuøecí, omáèka francouzská, knedlík	veèeøe
+2.3.1999	ryba- file smaené, bramborovı salát	veèeøe
+3.3.1999	ryba-file moøská štika, obloha	oslava
+4.3.1999	Bon Giorno-Baguete	veèeøe
+5.3.1999	kuøe na paprice, knedlík	veèeøe
+6.3.1999	polévka banánová	oslava
+6.3.1999	kapustové karbanátky, bramborová kaše s kapustou	oslava
+6.3.1999	PIZZA Americana	veèeøe
+7.3.1999	ryba - filé smaené, bramborová kaše	obìd
+7.3.1999	salát tlaèenkovı, rohlík	veèeøe
+8.3.1999	kuøe na paprice, knedlík	veèeøe
+9.3.1999	tìstoviny-nudle zapeèené se ampiony	veèeøe
+10.3.1999	kuøe-stehno uzenné, špenát, bramborovı knedlík	veèeøe
+11.3.1999	polévka droïová	veèeøe
+11.3.1999	fazole argentinské	veèeøe
+12.3.1999	pizza šunková	veèeøe
+13.3.1999	PIZZA QUATRO	veèeøe
+13.3.1999	polévka hrachová	obìd
+13.3.1999	ryba-smaené prsty, BAGETA, zelenina salát	veèeøe
+14.3.1999	maso vepøové, omáèka cibulová, knedlík	obìd
+14.3.1999	chlebíèky obloené	veèeøe
+15.3.1999	maso krùta, tìstovina, zelenina	veèeøe
+16.3.1999	knedlík špekovı plnìnı, cibulka, špenát	veèeøe
+17.3.1999	tìstoviny-nudle zapeèené se ampiony	veèeøe
+18.3.1999	párek, bramborová kaše	veèeøe
+19.3.1999	polévka gulášová	veèeøe
+20.3.1999	sır a celer smaenı, hranolky, tatarská omáèka	obìd
+20.3.1999	polévka bramborová	veèeøe
+21.3.1999	maso hovìzí na zázvoru, knedlík	obìd
+21.3.1999	studená veèeøe	veèeøe
+22.3.1999	špagety milánské	veèeøe
+23.3.1999	špagety milánské	veèeøe
+24.3.1999	rizoto, zelenina	veèeøe
+25.3.1999	plnìnı brambor knedlík, artyèoky	veèeøe
+26.3.1999	maso vepøové - øízky, bramborovı salát	veèeøe
+27.3.1999	sekaná, bramborovı salát	obìd
+27.3.1999	maso vepøové - špíz,  brambor	veèeøe
+28.3.1999	kuøe, nudle, ananas (Jáchym)	obìd
+28.3.1999	polévka slepièí	veèeøe
+29.3.1999	chleba zapeèenı-toust	veèeøe
+30.3.1999	PIZZA Americana	veèeøe
+31.3.1999	špagety milánské	veèeøe
+1.4.1999	karbanátek, brambor	veèeøe
+2.4.1999	polévka rajská	obìd
+2.4.1999	tìstoviny-nudle zapeèené se špenátem	veèeøe
+3.4.1999	studené jídlo-vıprava, vılet	obìd
+3.4.1999	knedlík špekovı plnìnı, cibulka, špenát	veèeøe
+4.4.1999	piknik v pøírodì	oslava
+5.4.1999	buøtguláš	obìd
+5.4.1999	salát vajíèkovı, chleba	veèeøe
+6.4.1999	maso vepøové, štìpánská omáèka, knedlík	veèeøe
+7.4.1999	maso kuøecí, vepøová játra China a obloha	oslava
+8.4.1999	PIZZA	veèeøe
+9.4.1999	co dùm dá	veèeøe
+10.4.1999	kuøe, nádivka	obìd
+10.4.1999	ryba treska moøská na kmínì	veèeøe
+11.4.1999	knedlík s vejci	obìd
+11.4.1999	buøtguláš	veèeøe
+12.4.1999	tìstoviny-vrtule ,zelenina, sır	veèeøe
+13.4.1999	jitrnice, brambor	veèeøe
+14.4.1999	hospodì dle vlastního vıbìru	veèeøe
+15.4.1999	maso vepøové, zelenina	veèeøe
+16.4.1999	CHINA, rye	veèeøe
+17.4.1999	maso vepøové, omáka zázvorová, knedlík	obìd
+17.4.1999	salát rybí, kudrnková polévka, rohlík	veèeøe
+18.4.1999	kuøe, nudle, ananas	obìd
+18.4.1999	salát MIXED, bageta	veèeøe
+19.4.1999	maso vepøové, omáèka cibulová, knedlík	veèeøe
+20.4.1999	hospoda dle vlastního vıbìru	oslava
+21.4.1999	maso vepøové, zelenina	veèeøe
+22.4.1999	China, zelenina	veèeøe
+23.4.1999	omeleta s bramborem a zeleninou	veèeøe
+24.4.1999	studené jídlo-vıprava, vılet	obìd
+24.4.1999	rybí prsty, brambor, tatarská omáèka	veèeøe
+25.4.1999	kuøe (stehno Malvína), nudle	obìd
+25.4.1999	krùtí karbanátky, chleba	veèeøe
+26.4.1999	China, zelenina	veèeøe
+27.4.1999	omaèka smetanová, knedlík	veèeøe
+28.4.1999	chlupaté knedlík plnìny masem, zelí	veèeøe
+29.4.1999	polévka houbová, salát šopskı	veèeøe
+30.4.1999	studená veèeøe	oslava
+1.5.1999	ryba pøírodní, brambor	obìd
+1.5.1999	buøtguláš	veèeøe
+2.5.1999	rolka burgundská kuøecí, brambor	obìd
+2.5.1999	polévka kudrnková, studená mísa	veèeøe
+3.5.1999	CHINA, rıe	veèeøe
+4.5.1999	salát tlaèenkovı	veèeøe
+5.5.1999	PIZZA šunková	veèeøe
+6.5.1999	plnìné knedlíky se špenátem	veèeøe
+7.5.1999	hamburger, salát bramborovı	veèeøe
+8.5.1999	china polévka, studenı obìd	obìd
+8.5.1999	China maso, zelenina	veèeøe
+9.5.1999	brynzové halušky	obìd
+9.5.1999	ryba zapeèená s bramborem	veèeøe
+10.5.1999	tìstoviny zapeèené se špenátem	veèeøe
+11.5.1999	nové brambory, èesneková pomazánka	veèeøe
+12.5.1999	PIZZA šunková	veèeøe
+13.5.1999	øízky vepøové,brambor	veèeøe 
+12.11.1999	China maso, zelenina	oslava
+19.11.1999	CHINA, rye	veèeøe
+20.11.1999	polévka dršková, chleba	obìd
+21.11.1999	kuøe, nudle, ananas	obìd
+21.11.1999	rizoto, okurka	veèeøe
+22.11.1999	hospoda dle vlastního vıbìru (KFC)	obìd
+25.11.1999	sekaná, bramborovı salát	veèeøe
+26.11.1999	maso vepøové, omáèka smetanová, knedlík	veèeøe
+27.11.1999	sır smaenı, brambory	obìd
+28.11.1999	maso uzené, zeleninová omáèka, knedlík, obloha	veèeøe
+28.11.1999	chléb arabskı plnìnı masem a zeleninou	veèeøe
+29.11.1999	maso telecí, smetanová omáèka, knedlík	veèeøe
+27.11.1999	špagety milánské	veèeøe
+30.11.1999	knedlík bramborovı, cibulka se salámem, zelí	veèeøe
+1.12.1999	PIZZA šunková	veèeøe
+2.12.1999	polévka dršková	veèeøe
+3.12.1999	China maso, zelenina	oslava
+4.12.1999	maso vepøové-segedínskı guláš, knedlík	oslava
+4.12.1999	polévka ampionová	veèeøe
+5.12.1999	MIKULÁŠ	veèeøe
+7.12.1999	maso hovìzí-guláš, knedlík	veèeøe
+8.12.1999	maso vepøové, špenát, knedlík	veèeøe
+9.12.1999	tìstoviny-vrtule ,zelenina, sır	veèeøe
+10.12.1999	CHINA, rıe	veèeøe
+11.12.1999	polévka kudrnková kuøecí asijská	obìd
+11.12.1999	sekaná, brambory	veèeøe
+12.12.1999	maso vepøové, obalované, plnìné nivou, brambor	obìd
+12.12.1999	polévka ampionová	veèeøe
+13.12.1999	knedlíky jahodové, tvrdı tvaroh	veèeøe
+14.12.1999	špagety	veèeøe
+15.12.1999	ryba s vejci, chleba, pøíloha	veèeøe
+16.12.1999	tìstoviny vrtule s porkem a nivou zapeèené	veèeøe
+1.1.2001	maso uzené, èoèka	obìd
+2.1.2001	špagety milánské	obìd
+2.1.2001	polévka  kuøecí 	veèeøe
+3.1.2001	tìstoviny-fleky, cikánská omáèka	veèeøe
+4.1.2001	polévka dršková, chleba	veèeøe
+5.1.2001	knedlík bramborovı, špenát, uzenné maso	veèeøe
+6.1.2001	polévka dršková	obìd
+6.1.2001	maso vepøové-segedínskı guláš, knedlík	veèeøe
+25.4.2002	slepice na vínì, knedlík	veèeøe
+24.4.2002	maso vepøové pøírodní, brambor	veèeøe
+2.5.2002	brambory s máslem	veèeøe
+1.5.2002	knedlík špekovı plnìnı, cibulka, špenát	veèeøe
+1.5.2002	kuøe na paprice, knedlík	obìd
+16.3.2005	kuøe prsa, koprová omáèka, knedlík	veèeøe
+16.3.2005	špagety, pasta Genovese, sır	obìd
+17.3.2005	PIZZA šunková	veèeøe
+18.3.2005	polévka  kuøecí	obìd
+18.3.2005	SENDVIÈ-TOUSTY	obìd
+21.5.2002	ryba na páøe, sır, brambory, tatarka	veèeøe
+1.1.2006	uzené maso, èoèka	oslava
+2.1.2006	kaviár, vejce, šunk, sır	veèeøe
+3.1.2006	brambor, mìkkı tvaroh s èesnekem a rozmarınou	veèeøe
+4.1.2006	vepøové maso, zelí, knedliky bramborové	veèeøe
+5.1.2006	polévka houbová	obìd
+5.1.2006	brokolice zapeèená s tousty, sır a vejce	veèeøe
+6.1.2006	maso kuøecí marinovaná prsa, bašamel, nádivka	veèeøe
+7.1.2006	tlaèenka salát,zelenina	veèeøe
+8.1.2006	kuøe peèené, americké brambory, ananas	obìd
+8.1.2006	sır s chlebem	veèeøe
+9.1.2006	závin z lístkového tìsta, zelí, uzenina	veèeøe
+10.1.2006	maso hovìzí,tatarskı biftek, topinka	veèeøe
+11.1.2006	maso vepøové, pøírodní krkovice, rajèata	oslava
+12.1.2006	maso hovìzí, guláš, brambory	veèeøe
+13.1.2006	slepice na paprice, knedlík	veèeøe
+14.1.2006	slepice na paprice, knedlík	obìd
+14.1.2006	tlaèenka salát, zelenina, chleba	veèeøe
+15.1.2006	kuøe peèené, americké brambory, ananas	obìd
+15.1.2006	studená veèeøe	veèeøe
+16.1.2006	polévka dršková, chleba	obìd
+16.1.2006	tìstoviny zapeèené, porek, rajèata, sır	veèeøe
+17.1.2006	klobása vinná, brambory, sálát 1000ostrovù	veèeøe
+18.1.2006	Pizza ètyø sırù	veèeøe
+19.1.2006	brambory, rajèata, okurka, zakysaná smetana	veèeøe
+20.1.2006	krùtí stehna, paprika, porek, zakysaná smetana, rıe	veèeøe
+21.1.2006	sekaná, kapusta, vejci, brambory kaše	obìd
+21.1.2006	tresèí játra, obloha,  chleba	veèeøe
+23.1.2006	Boloòské špagety	veèeøe
+24.1.2006	Špekové knedlíky, tymián, chilli, špenát	veèeøe
+25.1.2006	tresèí játra, chleba	veèeøe
+26.1.2006	tìstoviny-vrtule ,zelenina, sır	veèeøe
+27.1.2006	pizza Margarita	veèeøe
+28.1.2006	ryba hejk na èerném másle, nádivka	obìd
+28.1.2006	tlaèenka salát, zelenina, chleba	veèeøe
+29.1.2006	kuøe peèené, americké brambory, ananas	veèeøe
+30.1.2006	sekaná, brambory kaše, obloha	veèeøe
+31.1.2006	krùtí maso, zakysaná smetana, pepø, paprika, provensálské koøení, knedlík	veèeøe
+1.2.2006	pizza Margarita	veèeøe
+2.2.2006	špagety milánské	veèeøe
+2.2.2006	krùtí stehna, paprika, porek, zakysaná smetana, knedlík	obìd
+3.2.2006	polévka droïová	obìd
+3.2.2006	knedlík brambory, anglická slanina, cibule, (Malvína)	veèeøe
+4.2.2006	salát brambory, sekaná	obìd
+4.2.2006	tlaèenka salát, zelenina, chleba	veèeøe
+5.2.2006	kuøe peèené, americké brambory, ananas	obìd
+5.2.2006	chleba, cibule, salám	veèeøe
+6.2.2006	rizoto, brokolice	veèeøe
+7.2.2006	špagety, sır	veèeøe
+8.2.2006	slepièí polévka	veèeøe
+9.2.2006	palaèinky, pórek, (Malvína)	veèeøe
+10.2.2006	krùta polévka, vejce	obìd
+10.2.2006	krùta, feferonky, smetana, knedlík	veèeøe
+11.2.2006	brambory kaše, peèenı bùèek	oslava
+11.2.2006	salát tlaèenka, okurka, cibule, rajèata, kapie, chleba	veèeøe
+12.2.2006	kuøe peèené, americké brambory, ananas	obìd
+12.2.2006	krùta, feferonky, smetana, knedlík	veèeøe
+13.2.2006	brambory polévka, houby, chleba	obìd
+13.2.2006	maso vepøové, øízek smaenı, hranolky, tatarská omáèka, okurka salát (Kryštof)	veèeøe
+14.2.2006	suvlaki, gyros, pita chléba, tzaziki, (Valentyn-øecká teverna), camembert, francouzskı bar	oslava
+17.2.2006	ledvinky, slanina, smetana, knedlík	veèeøe
+18.2.2006	krùta, brambory, kapie	obìd
+18.2.2006	tlaèenka salát, zelenina, chleba	veèeøe
+19.2.2006	kuøe peèené, americké brambory, ananas	obìd
+20.2.2006	tìstoviny zapeèené, maso, vejce, zelenina	veèeøe
+21.2.2006	koláè JANA, (Malvína)	obìd
+21.2.2006	PIZZA šunková	veèeøe
+22.2.2006	uzenná makrela, cibule, chleba	veèeøe
+23.2.2006	salát MIXED, ledovı salát, vejce, surimi, italskı dresing, rajèata, okurka, jarní cibule, kapie	veèeøe
+24.2.2006	maso vepøové, krkovice, èesnek, oliva olej, cibule, rozmarın, smetana, knedlík	veèeøe
+25.2.2006	maso hovìzí, dušená mrkev, brambor	veèeøe
+26.2.2006	kuøe peèené, americké brambory, ananas	obìd
+27.2.2006	polévka hovìzí, játra knedlík, chleba	obìd
+27.2.2006	èoèka, cibule, èesnek, majoránka, paprika klobása, vejce volské oko	veèeøe
+28.2.2006	uzenné maso, špenát, chlupatı knedlík, cibule	veèeøe
+1.3.2006	PIZZA šunková	veèeøe
+2.3.2006	brambory francouzské, okurka	veèeøe
+3.3.2006	fondue, maso kuøecí, vepøové, krùtí, sır, ampiony, niva, omáèka avokádo, èesnek, kapie, rajèata, okurky, bagety	oslava
+4.3.2006	maso vepøové, krùta, kuøe, segedinskı guláš, knedlík	obìd
+4.3.2006	pizza 4 sıry	veèeøe
+5.3.2006	kuøe peèené, americké brambory, ananas	obìd
+5.3.2006	polévka kuøe	veèeøe
+6.3.2006	rohlík, šunka, sır Madeland, mandarinka	obìd
+6.3.2006	smaenı hermelín, karbanátek, brambory, okurka, rajèe, kapie salát	veèeøe
+7.3.2006	houska, šunka, sır Madeland, banán, horalka	obìd
+7.3.2006	pizza 4 sır	veèeøe
+8.3.2006	houska, šunka, sır, pomeranè	obìd
+8.3.2006	krùta maso, hranolky	veèeøe
+9.3.2006	houska, šunka, sır Hermelín, mandarinka	obìd
+9.3.2006	uzenné maso, brambory kaše	veèeøe
+10.3.2006	bageta, uherskı salám, sır, palivec, mandarinka, jablko	obìd
+10.3.2006	plnìná paprika, mleté maso, rıe	veèeøe
+11.3.2006	špenát, brambory knedlík	obìd
+11.3.2006	tlaèenka salát, zelenina, chleba	veèeøe
+12.3.2006	kuøe peèené, americké brambory, ananas	obìd
+13.3.2006	brambory francouzské, okurka	veèeøe
+14.3.2006	brambory francouzské, okurka	veèeøe
+15.3.2006	maso vepøové-segedinskı guláš, knedlík	veèeøe
+16.3.2006	sekaná, brambory kaše, obloha	veèeøe
+17.3.2006	špagety milánské	veèeøe
+18.3.2006	vepøové maso, zelí, knedliky bramborové	obìd
+18.3.2006	tlaèenka salát, zelenina, chleba	veèeøe
+19.3.2006	kuøe peèené, americké brambory, ananas	obìd
+20.3.2006	pizza 4 sır	veèeøe
+21.3.2006	maso vepøové, pøírodní krkovice, rajèata	veèeøe
+22.3.2006	lasagne, maso mleté, mozarella, rajèata	veèeøe
+23.3.2006	hermelín smaenı, brambory, tatarská omáèka	veèeøe
+24.3.2006	Boloòské špagety	veèeøe
+25.3.2006	maso vepøové - øízky, bramborovı salát	obìd
+25.3.2006	tlaèenka salát,zelenina	veèeøe
+26.3.2006	kuøe peèené, americké brambory, ananas	obìd
+26.3.2006	co dá lednice?	veèeøe
+27.3.2006	tìstoviny zapeèené, porek, rajèata, sır	veèeøe
+28.3.2006	rizoto, brokolice	veèeøe
+29.3.2006	maso vepøové, pøírodní krkovice, rajèata	veèeøe
+30.3.2006	buøtguláš	veèeøe
+31.3.2006	maso vepøové, omáèka se šalvìjí, knedlík	veèeøe
+1.4.2006	brambory nové, tvaroh, balkánskı sır, bazalka, èesnek, zelí	obìd
+1.4.2006	tlaèenka salát, zelenina, chleba	veèeøe
+2.4.2006	kuøe peèené, americké brambory, ananas	obìd
+2.4.2006	co dá lednice?	veèeøe
+3.4.2006	chleba zapeèenı, salám, sır, cibule, èesnek	veèeøe
+3.4.2006	maso krùta, stehenní øízky, kapie, cibule, okurka, rajèata, bageta	veèeøe
+4.4.2006	tìstoviny, bešamel, sır	veèeøe
+5.4.2006	PIZZA šunková	veèeøe
+6.4.2006	ledvinky, šalvìj, rıe	veèeøe
+7.4.2006	bramborák, zelí, rajèata (Kryštof)	veèeøe
+8.4.2006	èoèka, vejce	obìd
+8.4.2006	ledvinky, šalvìj, rıe	veèeøe
+9.4.2006	kuøe peèené,  brambory, 	obìd
+9.4.2006	kuøe polévka	veèeøe
+10.4.2006	pizza 4 sıry	veèeøe
+11.4.2006	krùta maso, rojaská omáèka, knedlík	veèeøe
+11.4.2006	èoèka polévka	obìd
+12.4.2006	torteliny, sır, maso mleté, parmezán omáèka	veèeøe
+13.4.2006	smaenı øízek, chleba	veèeøe
+14.4.2006	mexické placky Tortillas, omáèka Tortillas, krùta maso	veèeøe
+15.4.2006	salát, brambory, sekaná	obìd
+15.4.2006	bramborák (Plzeò)	obìd
+15.4.2006	tlaèenka salát, zelenina, chleba	veèeøe
+16.4.2006	polévka  kuøecí	obìd
+16.4.2006	chlupatı knedlík, zelí, maso vepøové (Marcela), 	veèeøe
+17.4.2006	kuøe, nádivka, ananas (velikonoce)	obìd
+17.4.2006	vejce salát, chleba (velikonoce)	veèeøe
+18.4.2006	ledvinky, slanina, smetana, knedlík	veèeøe
+19.4.2006	tìstoviny, bešamel, sır	veèeøe
+20.4.2006	vepøové maso bùèek peèená nasívaná roláda, slanina, vejce natvrdo, hoøèice, okurky, slanina anglická, budapeš klobása, brambory knedlík, zelí	veèeøe
+26.4.2006	krùta maso, svíèková omáèka, knedlík	veèeøe
+25.4.2006	èoèka, klobása	veèeøe
+23.4.2006	kuøe peèené, americké brambory, ananas	obìd
+22.4.2006	klobása, chleba	obìd
+23.2.2019	vepøovı øízek, brambory	obìd
+22.2.2019	jatrová paštika s brusinkami, chleba	veèeøe
+17.2.2019	kuøe, tìstoviny	obìd
+21.2.2019	kuøe, tìstoviny	veèeøe

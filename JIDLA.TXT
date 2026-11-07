@@ -1,0 +1,60 @@
+DATUM	 JIDLOSEBOU
+23.2.2019	MASO-vepøové, BRAMBORY, ØÍZEK	obìd
+22.2.2019	PAŠTIKA-játrová-s-brusinkami, CHLEBA	veèeøe
+17.2.2019	MASO-kuøecí, TÌSTOVINY, peèené-celé-KUØE	obìd
+21.2.2019	MASO-kuøecí, TÌSTOVINY	veèeøe
+23.2.2019	MASO-vepøové, CHLEBA, ØÍZEK	veèeøe
+24.2.2019	MASO-kuøecí, BRAMBORY, ZELENINA-SALÁT, peèená-spodní-stehna	obìd
+24.2.2019	UZENINA-klobása, ZELENINA, CHLEBA, LEÈO	veèeøe
+25.2.2019	UZENINA-klobása, TÌSTOVINY, LEÈO	obìd
+26.2.2019	MASO-kuøecí, SMETANA, RÝŽE, kuøecí-srdce	veèeøe
+26.2.2019	zmrzlina-COPPA-CABANA	obìd
+27.2.2019	MASO-kuøecí, SMETANA, RÝŽE, kuøecí-srdce	obìd
+28.2.2019	UZENINA-klobása, tìstoviny, LEÈO	veèeøe
+28.2.2019	BRAMBORY, BRAMBORÁK	obìd
+25.2.2019	ÈOKOLÁDA	veèeøe
+27.2.2019	UZENINA-klobása, TÌSTOVINY, LEÈO	veèeøe
+1.3.2019	MASO-kuøecí, SMETANA, RÝŽE, kuøecí-srdce	obìd
+3.3.2019	MASO-kuøecí, CHLEBA, peèené-celé-KUØE	obìd
+2.3.2019	PALAÈINKY, PÓREK	obìd
+2.3.2019	MASO-vepøové, CHLEBA, CIBULE	veèeøe
+4.3.2019	MASO-vepøové, CHLEBA, CIBULE	obìd
+4.3.2019	KLOBÁSA, HRÁCH	veèeøe
+5.3.2019	KLOBÁSA, HRÁCH	obìd
+6.3.2019	CHLEBA, ÈESNEK, ZELENINA-salát, ZELÍ	veèeøe
+6.3.2019	KLOBÁSA, HRÁCH	obìd
+6.3.2019	BRAMBORY, HRANOLKY	veèeøe
+2.3.2019	MASO-kuøecí, SMETANA, RÝŽE, kuøecí-srdce	veèeøe
+2.3.2019	MASO-kuøecí, SMETANA, RÝŽE, kuøecí-srdce	obìd
+7.3.2019	KLOBÁSA, HRÁCH	veèeøe
+7.3.2019	BRAMBORY, FLORA	obìd
+8.3.2019	MASO-kuøecí, JÁTRA, BRAMBORY	veèeøe
+8.3.2019	zmrzlina-COPPA-CABANA	obìd
+11.3.2019	MASO-vepøové, ŠPENÁT, GNOCHI	veèeøe
+12.3.2019	MASO-vepøové, SEKANÁ, SALÁT-bramborový	obìd
+13.3.2019	MASO-vepøové, SEKANÁ, SALÁT-bramborový	veèeøe
+17.3.2019	MASO-kuøecí, FENYKL, peèené-celé-KUØE	obìd
+16.3.2019	MASO-vepøové, TÌSTOVINY, CELER	obìd
+15.3.2019	MASO-vepøové, TÌSTOVINY, CELER	veèeøe
+18.3.2019	MASO-vepøové, TÌSTOVINY, GULÁŠ  SZEGEDINSKÝ	obìd
+18.3.2019	MASO-kuøecí, TLAÈENKA, CHLEBA	veèeøe
+19.3.2019	MASO-vepøové, TÌSTOVINY, GULÁŠ  SZEGEDINSKÝ	veèeøe
+20.3.2019	VEJCE, CIBULKA	obìd
+20.3.2019	MASO-vepøové, KNEDLIK, GULÁŠ  SZEGEDINSKÝ	veèeøe
+21.3.2019	CHILLI-CON-CARNE, FAZOLE, KLOBÁSA	obìd
+21.3.2019	RYBÍ-MASO, CIBULE, RYBIÈKY-KONZERVA	veèeøe
+16.6.2019	MASO-kuøecí, BRAMBORY, ZELENINA-SALÁT, KUØE CELÉ	obìd
+19.6.2019	SÝR AMŽENY, BRAMBOR, TATASKÁ OMÁÈKA, ZELENINA SALÁT	veèeøe
+20.6.2019	KVÌTÁK SMAŽENÝ, BRAMBOR, TATARSKÁ OMÁÈKA, ZELENINA SALÁT	veèeøe
+23.7.2019	PALAÈINKY, PÓREK	veèeøe
+21.7.2019	MASO-kuøecí, TÌSTOVINY, peèené-2x1/4-KUØE, RYÝE	obìd
+26.7.2019	FAZOLKY, BRAMBOR, SMETANOVÁ OMÁÈKA, NIVA	veèeøe
+1.4.2021	KUØECÍ MASO, FAZOLKY NA SMETANÌ	obìd
+3.4.2021	KUØE-smažený øízek, brambor, salát	obìd
+4.4.2021	RYBA- Pstruh peèený, brambor, salát	obìd
+5.4.2021	MLETÉ MASO -ražnièi, brambor, salát	obìd
+6.4.2021	RISOTO, salát zelenina	obìd
+7.4.2021	RISOTO, salát zelenina	obìd
+2.4.2021	KUØECÍ MASO, FAZOLKY NA SMETANÌ	obìd
+14.5.2021	SÝR SMAŽENÝ, BRAMBOR, TATARSKÁ OMÁÈKA	obìd
+14.5.2021	SÝR SMAŽENÝ, BRAMBOR, TATARSKÁ OMÁÈKA	obìd

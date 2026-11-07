@@ -1,0 +1,2842 @@
+[
+  {
+    "datum": "3.8.1998",
+    "jidlo": "PIZZA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.8.1998",
+    "jidlo": "špenát,uzenné maso, bramborový knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.8.1998",
+    "jidlo": "brambory francouzské, okurka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.8.1998",
+    "jidlo": "kuře grilované, nádivka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.8.1998",
+    "jidlo": "polévka hovězí kudrnková asijská",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.8.1998",
+    "jidlo": "rizoto, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.8.1998",
+    "jidlo": "maso hovězí, kaparová omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.8.1998",
+    "jidlo": "salát tlačenkový",
+    "typ": "oslava"
+  },
+  {
+    "datum": "31.8.1998",
+    "jidlo": "karbanátek, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.9.1998",
+    "jidlo": "sýr smažený, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.9.1998",
+    "jidlo": "polévka drožďová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.9.1998",
+    "jidlo": "PIZZA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.9.1998",
+    "jidlo": "rybí karbanátky, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.9.1998",
+    "jidlo": "maso vepřové, smetanová omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.9.1998",
+    "jidlo": "kuře, nudle, ananas (KRYŠTOF)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "6.9.1998",
+    "jidlo": "salát MIXED španělský",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.9.1998",
+    "jidlo": "klobása, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.9.1998",
+    "jidlo": "ryba na páře, sýr, brambory, tatarka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.9.1998",
+    "jidlo": "těstoviny zapečené, obloha",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.9.1998",
+    "jidlo": "hamburger, chleba, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.9.1998",
+    "jidlo": "hospoda dle vlastního výběru",
+    "typ": "oběd"
+  },
+  {
+    "datum": "13.9.1998",
+    "jidlo": "maso-uzenný jazyk, brambory, obloha",
+    "typ": "oslava"
+  },
+  {
+    "datum": "14.9.1998",
+    "jidlo": "knedlík švestkový, tvaroch",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.9.1998",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.9.1998",
+    "jidlo": "maso tří barev, obloha",
+    "typ": "oslava"
+  },
+  {
+    "datum": "17.9.1998",
+    "jidlo": "lunchelot, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.9.1998",
+    "jidlo": "maso krůtí-prsa, hranolky, tatarská omáčka, obloha",
+    "typ": "oslava"
+  },
+  {
+    "datum": "19.9.1998",
+    "jidlo": "polévka kudrnková kuřecí asijská",
+    "typ": "oběd"
+  },
+  {
+    "datum": "19.9.1998",
+    "jidlo": "ryba - uzenné makrely, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.9.1998",
+    "jidlo": "těstoviny-fleky zapečené se špenátem",
+    "typ": "oběd"
+  },
+  {
+    "datum": "20.9.1998",
+    "jidlo": "salát MIXED španělský",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.9.1998",
+    "jidlo": "párek, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.9.1998",
+    "jidlo": "maso vepřové, omáčka se šalvějí, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.9.1998",
+    "jidlo": "studená",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.9.1998",
+    "jidlo": "knedlík s měruňkami, tvaroch",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.9.1998",
+    "jidlo": "PIZZA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.9.1998",
+    "jidlo": "studené jídlo-výprava, výlet",
+    "typ": "oběd"
+  },
+  {
+    "datum": "26.9.1998",
+    "jidlo": "maso vepřové-řízek obalovaný, salát bramborový",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.9.1998",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.9.1998",
+    "jidlo": "zavináč+kuřecí kokteil",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.9.1998",
+    "jidlo": "kukuřice vařená, salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "29.9.1998",
+    "jidlo": "polévka bramborová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "30.9.1998",
+    "jidlo": "chlupatý knedlík, zelí",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.10.1998",
+    "jidlo": "polévka drožďová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.10.1998",
+    "jidlo": "párek, chleba, hořčice nebo kečup",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.10.1998",
+    "jidlo": "maso hovězí-guláš, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.10.1998",
+    "jidlo": "těstoviny-nudle zapečené se žampiony",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.10.1998",
+    "jidlo": "těstoviny zapečené",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.10.1998",
+    "jidlo": "maso vepřové-segedinský guláš, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.10.1998",
+    "jidlo": "ryba zapečená s brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.10.1998",
+    "jidlo": "polévka bramborová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.10.1998",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.10.1998",
+    "jidlo": "studené jídlo-výprava, výlet",
+    "typ": "oběd"
+  },
+  {
+    "datum": "10.10.1998",
+    "jidlo": "vnitřnosti-kuřecí žaludky, kaparová omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.10.1998",
+    "jidlo": "kuře, nudle, ananas (Malvína)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "11.10.1998",
+    "jidlo": "knedlík s vejci",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.10.1998",
+    "jidlo": "smažený sýr, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.10.1998",
+    "jidlo": "brambory s česnekovou omáčkou",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.10.1998",
+    "jidlo": "ryba-smažené filé prsty, brambory, tatarská omáčka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.10.1998",
+    "jidlo": "maso CHINA, rýže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.10.1998",
+    "jidlo": "polévka dršťková, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.10.1998",
+    "jidlo": "těstoviny-nudle zapečené se špenátem",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.10.1998",
+    "jidlo": "PIZZA mexická",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.10.1998",
+    "jidlo": "párek, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.10.1998",
+    "jidlo": "maso vepřové-segedinský guláš, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.10.1998",
+    "jidlo": "kuře, nudle, ananas (Jáchym)",
+    "typ": "večeře"
+  },
+  {
+    "datum": "31.10.1998",
+    "jidlo": "polévka bramborová",
+    "typ": "oběd"
+  },
+  {
+    "datum": "31.10.1998",
+    "jidlo": "špekové knedlíky",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.11.1998",
+    "jidlo": "PIZZA šunková",
+    "typ": "oběd"
+  },
+  {
+    "datum": "1.11.1998",
+    "jidlo": "ryba mořská přírodně, brambor, tatarská omáčka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.11.1998",
+    "jidlo": "vepřový řízek, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.11.1998",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.11.1998",
+    "jidlo": "maso vepřové uzenné, špenát, bramborový knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "11.11.1998",
+    "jidlo": "mrkev dušená na víně, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.11.1998",
+    "jidlo": "krůtí rolka po burgundsku, brambor",
+    "typ": "oslava"
+  },
+  {
+    "datum": "13.11.1998",
+    "jidlo": "maso hovězí-roštěnky, svíčková omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.11.1998",
+    "jidlo": "omeleta vaječná",
+    "typ": "oběd"
+  },
+  {
+    "datum": "14.11.1998",
+    "jidlo": "sekaná, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.11.1998",
+    "jidlo": "ryba, brambory (Dejvice)",
+    "typ": "oslava"
+  },
+  {
+    "datum": "15.11.1998",
+    "jidlo": "chleba zapečený-toust, obloha",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.11.1998",
+    "jidlo": "maso vepřové-řízek v těstíčku, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.11.1998",
+    "jidlo": "párek, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.11.1998",
+    "jidlo": "studená večeře",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.11.1998",
+    "jidlo": "fazolky na smetaně, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.11.1998",
+    "jidlo": "knedlík špekový plněný, cibulka, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.11.1998",
+    "jidlo": "kuře, nudle, ananas (Kryštof)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.11.1998",
+    "jidlo": "chleba zapečený-toust",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.11.1998",
+    "jidlo": "ryba mořská přírodně, brambor, tatarská omáčka",
+    "typ": "oběd"
+  },
+  {
+    "datum": "22.11.1998",
+    "jidlo": "hamburger, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.11.1998",
+    "jidlo": "PIZZA šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.11.1998",
+    "jidlo": "maso vepřové-řízek smažený, bramborový salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.11.1998",
+    "jidlo": "hovězí maso-ragú, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.11.1998",
+    "jidlo": "polévka gulášová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.11.1998",
+    "jidlo": "těstoviny.TRICOLORE, cikánská omáčka, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.11.1998",
+    "jidlo": "polévka pórková",
+    "typ": "oběd"
+  },
+  {
+    "datum": "28.11.1998",
+    "jidlo": "chlebíčky obložené",
+    "typ": "oslava"
+  },
+  {
+    "datum": "29.11.1998",
+    "jidlo": "buřtguláš",
+    "typ": "oběd"
+  },
+  {
+    "datum": "29.11.1998",
+    "jidlo": "buřtguláš",
+    "typ": "večeře"
+  },
+  {
+    "datum": "30.11.1998",
+    "jidlo": "sýr smažený, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.12.1998",
+    "jidlo": "hospodě dle vlastního výběru",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.12.1998",
+    "jidlo": "klobása vinná, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.12.1998",
+    "jidlo": "maso CHINA, rýže",
+    "typ": "oslava"
+  },
+  {
+    "datum": "4.12.1998",
+    "jidlo": "párek, čočka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.12.1998",
+    "jidlo": "maso vepřové, těstoviny, sýr",
+    "typ": "oběd"
+  },
+  {
+    "datum": "5.12.1998",
+    "jidlo": "MIKULÁŠ",
+    "typ": "oslava"
+  },
+  {
+    "datum": "6.12.1998",
+    "jidlo": "maso krůtí-roláda burgundská, brambory",
+    "typ": "oslava"
+  },
+  {
+    "datum": "6.12.1998",
+    "jidlo": "polévka bramborová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.12.1998",
+    "jidlo": "ryba-karbanátky, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.12.1998",
+    "jidlo": "knedlík špekový, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.12.1998",
+    "jidlo": "maso hovězí.roštěnky na šalvěji, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.12.1998",
+    "jidlo": "toust zapékaný chléb, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.12.1998",
+    "jidlo": "hamburger, bramborový salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.12.1998",
+    "jidlo": "salát bramborový",
+    "typ": "oběd"
+  },
+  {
+    "datum": "12.12.1998",
+    "jidlo": "PIZZA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.12.1998",
+    "jidlo": "hospoda dle výběru (KFC)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "13.12.1998",
+    "jidlo": "maso vepřové-segedínský guláš, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.12.1998",
+    "jidlo": "karbanátky, brambor, tatarská omáčka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.12.1998",
+    "jidlo": "těstoviny-fleky, cikánská omáčka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.12.1998",
+    "jidlo": "hamburger, rýže alžírská s čočkou",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.12.1998",
+    "jidlo": "párek, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.12.1998",
+    "jidlo": "kuře, nádivka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.12.1998",
+    "jidlo": "chléb arabský, plněný masem a zeleninou",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.12.1998",
+    "jidlo": "polévka gulášová",
+    "typ": "oběd"
+  },
+  {
+    "datum": "20.12.1998",
+    "jidlo": "HEMENEX",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.12.1998",
+    "jidlo": "maso vepřové, omáčka smetanová, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.12.1998",
+    "jidlo": "špagety",
+    "typ": "milánské"
+  },
+  {
+    "datum": "23.12.1998",
+    "jidlo": "studená večeře",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.12.1998",
+    "jidlo": "kapr smažený, vánoční bramborový salát",
+    "typ": "oslava"
+  },
+  {
+    "datum": "25.12.1998",
+    "jidlo": "maso vepřové-uzenný jazyk, brambor (u Majky)",
+    "typ": "oslava"
+  },
+  {
+    "datum": "26.12.1998",
+    "jidlo": "husa, zelí, knedlík (u Marcely)",
+    "typ": "oslava"
+  },
+  {
+    "datum": "27.12.1998",
+    "jidlo": "kapr smažený, vánoční bramborový salát",
+    "typ": "oběd"
+  },
+  {
+    "datum": "27.12.1998",
+    "jidlo": "rohlík zapečený",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.12.1998",
+    "jidlo": "HEMENEX",
+    "typ": "večeře"
+  },
+  {
+    "datum": "29.12.1998",
+    "jidlo": "hospoda dle vlastního výběru (KFC)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "29.12.1998",
+    "jidlo": "polévka česneková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "30.12.1998",
+    "jidlo": "špekový knedlík, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "31.12.1998",
+    "jidlo": "silvestrovské menu",
+    "typ": "oslava"
+  },
+  {
+    "datum": "1.1.1999",
+    "jidlo": "uzené maso, čočka",
+    "typ": "oslava"
+  },
+  {
+    "datum": "2.1.1999",
+    "jidlo": "špagety",
+    "typ": "milánské"
+  },
+  {
+    "datum": "2.1.1999",
+    "jidlo": "vepřové maso, burgundská omáčka, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.1.1999",
+    "jidlo": "kuře, nudle, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "3.1.1999",
+    "jidlo": "polévka dršťková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.1.1999",
+    "jidlo": "maso-řízek vepřový holandský, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.1.1999",
+    "jidlo": "chleba zapečený v MV, zelenina salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.1.1999",
+    "jidlo": "ryba na páře, sýr, brambory, tatarka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.1.1999",
+    "jidlo": "salát MIXED, španělský",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.1.1999",
+    "jidlo": "kuře na paprice, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.1.1999",
+    "jidlo": "chlebíčky obložené",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.1.1999",
+    "jidlo": "brambory s máslem",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.1.1999",
+    "jidlo": "maso a ryže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.1.1999",
+    "jidlo": "maso vepřové-přírodní řízek se sýrem, hranolky a tatarská  omáčka",
+    "typ": "oslava"
+  },
+  {
+    "datum": "12.1.1999",
+    "jidlo": "špekový knedlík, zelí",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.1.1999",
+    "jidlo": "fazolky na smetaně, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.1.1999",
+    "jidlo": "ryba-smažené prsty, bramborová kaše, zelenina salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.1.1999",
+    "jidlo": "PIZZA šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.1.1999",
+    "jidlo": "polévka hrachová",
+    "typ": "oběd"
+  },
+  {
+    "datum": "16.1.1999",
+    "jidlo": "hovězí maso, žampionová omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.1.1999",
+    "jidlo": "klobása, brambory",
+    "typ": "oběd"
+  },
+  {
+    "datum": "17.1.1999",
+    "jidlo": "holandské karbanátky, chleba, obloha",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.1.1999",
+    "jidlo": "kuře alla bažant, zelí, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.1.1999",
+    "jidlo": "šunkofleky",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.1.1999",
+    "jidlo": "hamburger",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.1.1999",
+    "jidlo": "polévka gulášová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.1.1999",
+    "jidlo": "rybí karbanátky, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.1.1999",
+    "jidlo": "maso uzené, brambor, obloha",
+    "typ": "oběd"
+  },
+  {
+    "datum": "23.1.1999",
+    "jidlo": "studená večeře",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.1.1999",
+    "jidlo": "čevabčiči alla Malvína, brambor, obloha",
+    "typ": "oběd"
+  },
+  {
+    "datum": "24.1.1999",
+    "jidlo": "vepřová kotleta na Curi, bramboráčky",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.1.1999",
+    "jidlo": "cikánská pečeně, bramborový knedlík, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.1.1999",
+    "jidlo": "rizoto, okurka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.1.1999",
+    "jidlo": "párek, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.1.1999",
+    "jidlo": "sekaná, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "29.1.1999",
+    "jidlo": "kuřecí maso na Madrasském curi, obloha",
+    "typ": "večeře"
+  },
+  {
+    "datum": "30.1.1999",
+    "jidlo": "maso hovězí-guláš, knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "30.1.1999",
+    "jidlo": "polévka bramborová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "31.1.1999",
+    "jidlo": "kuře, nudle, ananas (Malvína)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "31.1.1999",
+    "jidlo": "toust zapékaný chléb, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.2.1999",
+    "jidlo": "párek, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.2.1999",
+    "jidlo": "vepřové maso, kaparová omáčka, maso",
+    "typ": "oběd"
+  },
+  {
+    "datum": "3.2.1999",
+    "jidlo": "ryba mořská zapečená s vejcem, chleb, zeleninovy salat",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.2.1999",
+    "jidlo": "karbanátek, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.2.1999",
+    "jidlo": "PIZZA",
+    "typ": "oběd"
+  },
+  {
+    "datum": "6.2.1999",
+    "jidlo": "nudle zapečené se špenátem",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.2.1999",
+    "jidlo": "bramboráky",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.2.1999",
+    "jidlo": "smažený sýr, brambory",
+    "typ": "oběd"
+  },
+  {
+    "datum": "9.2.1999",
+    "jidlo": "maso CHINA, rýže",
+    "typ": "oběd"
+  },
+  {
+    "datum": "9.2.1999",
+    "jidlo": "špekové knedlíky, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.2.1999",
+    "jidlo": "klobása vinná-šnek, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.2.1999",
+    "jidlo": "kuře medailonky, obloha, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.2.1999",
+    "jidlo": "fazolky na smetaně, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.2.1999",
+    "jidlo": "maso hovězí-guláš, knedlíky",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.2.1999",
+    "jidlo": "hamburger",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.2.1999",
+    "jidlo": "rizoto",
+    "typ": ""
+  },
+  {
+    "datum": "18.2.1999",
+    "jidlo": "ryba uzenná, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.2.1999",
+    "jidlo": "PIZZA šunková",
+    "typ": "oběd"
+  },
+  {
+    "datum": "20.2.1999",
+    "jidlo": "těstoviny-Tortelloni e spinaci",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.2.1999",
+    "jidlo": "pizza šunková",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.2.1999",
+    "jidlo": "masové kuličky, bramborový salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.2.1999",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.2.1999",
+    "jidlo": "salát MIXED, španělský",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.2.1999",
+    "jidlo": "hovězí maso, žampionová omáčka, knedlíky",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.2.1999",
+    "jidlo": "polévka čočková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.2.1999",
+    "jidlo": "sekaná, bramborový salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.2.1999",
+    "jidlo": "maso CHINA, rýže",
+    "typ": "oběd"
+  },
+  {
+    "datum": "27.2.1999",
+    "jidlo": "špekové knedlíky, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.2.1999",
+    "jidlo": "maso vepřové-naložené, nudle rýžové",
+    "typ": "oběd"
+  },
+  {
+    "datum": "1.3.1999",
+    "jidlo": "maso kuřecí, omáčka francouzská, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.3.1999",
+    "jidlo": "ryba- file smažené, bramborový salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.3.1999",
+    "jidlo": "ryba-file mořská štika, obloha",
+    "typ": "oslava"
+  },
+  {
+    "datum": "4.3.1999",
+    "jidlo": "Bon Giorno-Baguete",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.3.1999",
+    "jidlo": "kuře na paprice, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.3.1999",
+    "jidlo": "polévka banánová",
+    "typ": "oslava"
+  },
+  {
+    "datum": "6.3.1999",
+    "jidlo": "kapustové karbanátky, bramborová kaše s kapustou",
+    "typ": "oslava"
+  },
+  {
+    "datum": "6.3.1999",
+    "jidlo": "PIZZA Americana",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.3.1999",
+    "jidlo": "ryba - filé smažené, bramborová kaše",
+    "typ": "oběd"
+  },
+  {
+    "datum": "7.3.1999",
+    "jidlo": "salát tlačenkový, rohlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.3.1999",
+    "jidlo": "kuře na paprice, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.3.1999",
+    "jidlo": "těstoviny-nudle zapečené se žampiony",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.3.1999",
+    "jidlo": "kuře-stehno uzenné, špenát, bramborový knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.3.1999",
+    "jidlo": "polévka drožďová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.3.1999",
+    "jidlo": "fazole argentinské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.3.1999",
+    "jidlo": "pizza šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.3.1999",
+    "jidlo": "PIZZA QUATRO",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.3.1999",
+    "jidlo": "polévka hrachová",
+    "typ": "oběd"
+  },
+  {
+    "datum": "13.3.1999",
+    "jidlo": "ryba-smažené prsty, BAGETA, zelenina salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.3.1999",
+    "jidlo": "maso vepřové, omáčka cibulová, knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "14.3.1999",
+    "jidlo": "chlebíčky obložené",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.3.1999",
+    "jidlo": "maso krůta, těstovina, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.3.1999",
+    "jidlo": "knedlík špekový plněný, cibulka, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.3.1999",
+    "jidlo": "těstoviny-nudle zapečené se žampiony",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.3.1999",
+    "jidlo": "párek, bramborová kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.3.1999",
+    "jidlo": "polévka gulášová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.3.1999",
+    "jidlo": "sýr a celer smažený, hranolky, tatarská omáčka",
+    "typ": "oběd"
+  },
+  {
+    "datum": "20.3.1999",
+    "jidlo": "polévka bramborová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.3.1999",
+    "jidlo": "maso hovězí na zázvoru, knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.3.1999",
+    "jidlo": "studená večeře",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.3.1999",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.3.1999",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.3.1999",
+    "jidlo": "rizoto, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.3.1999",
+    "jidlo": "plněný brambor knedlík, artyčoky",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.3.1999",
+    "jidlo": "maso vepřové - řízky, bramborový salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.3.1999",
+    "jidlo": "sekaná, bramborový salát",
+    "typ": "oběd"
+  },
+  {
+    "datum": "27.3.1999",
+    "jidlo": "maso vepřové - špíz,  brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.3.1999",
+    "jidlo": "kuře, nudle, ananas (Jáchym)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "28.3.1999",
+    "jidlo": "polévka slepičí",
+    "typ": "večeře"
+  },
+  {
+    "datum": "29.3.1999",
+    "jidlo": "chleba zapečený-toust",
+    "typ": "večeře"
+  },
+  {
+    "datum": "30.3.1999",
+    "jidlo": "PIZZA Americana",
+    "typ": "večeře"
+  },
+  {
+    "datum": "31.3.1999",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.4.1999",
+    "jidlo": "karbanátek, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.4.1999",
+    "jidlo": "polévka rajská",
+    "typ": "oběd"
+  },
+  {
+    "datum": "2.4.1999",
+    "jidlo": "těstoviny-nudle zapečené se špenátem",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.4.1999",
+    "jidlo": "studené jídlo-výprava, výlet",
+    "typ": "oběd"
+  },
+  {
+    "datum": "3.4.1999",
+    "jidlo": "knedlík špekový plněný, cibulka, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.4.1999",
+    "jidlo": "piknik v přírodě",
+    "typ": "oslava"
+  },
+  {
+    "datum": "5.4.1999",
+    "jidlo": "buřtguláš",
+    "typ": "oběd"
+  },
+  {
+    "datum": "5.4.1999",
+    "jidlo": "salát vajíčkový, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.4.1999",
+    "jidlo": "maso vepřové, štěpánská omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.4.1999",
+    "jidlo": "maso kuřecí, vepřová játra China a obloha",
+    "typ": "oslava"
+  },
+  {
+    "datum": "8.4.1999",
+    "jidlo": "PIZZA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.4.1999",
+    "jidlo": "co dům dá",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.4.1999",
+    "jidlo": "kuře, nádivka",
+    "typ": "oběd"
+  },
+  {
+    "datum": "10.4.1999",
+    "jidlo": "ryba treska mořská na kmíně",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.4.1999",
+    "jidlo": "knedlík s vejci",
+    "typ": "oběd"
+  },
+  {
+    "datum": "11.4.1999",
+    "jidlo": "buřtguláš",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.4.1999",
+    "jidlo": "těstoviny-vrtule ,zelenina, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.4.1999",
+    "jidlo": "jitrnice, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.4.1999",
+    "jidlo": "hospodě dle vlastního výběru",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.4.1999",
+    "jidlo": "maso vepřové, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.4.1999",
+    "jidlo": "CHINA, ryže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.4.1999",
+    "jidlo": "maso vepřové, omážka zázvorová, knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "17.4.1999",
+    "jidlo": "salát rybí, kudrnková polévka, rohlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.4.1999",
+    "jidlo": "kuře, nudle, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "18.4.1999",
+    "jidlo": "salát MIXED, bageta",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.4.1999",
+    "jidlo": "maso vepřové, omáčka cibulová, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.4.1999",
+    "jidlo": "hospoda dle vlastního výběru",
+    "typ": "oslava"
+  },
+  {
+    "datum": "21.4.1999",
+    "jidlo": "maso vepřové, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.4.1999",
+    "jidlo": "China, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.4.1999",
+    "jidlo": "omeleta s bramborem a zeleninou",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.4.1999",
+    "jidlo": "studené jídlo-výprava, výlet",
+    "typ": "oběd"
+  },
+  {
+    "datum": "24.4.1999",
+    "jidlo": "rybí prsty, brambor, tatarská omáčka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.4.1999",
+    "jidlo": "kuře (stehno Malvína), nudle",
+    "typ": "oběd"
+  },
+  {
+    "datum": "25.4.1999",
+    "jidlo": "krůtí karbanátky, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.4.1999",
+    "jidlo": "China, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.4.1999",
+    "jidlo": "omačka smetanová, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.4.1999",
+    "jidlo": "chlupaté knedlík plněny masem, zelí",
+    "typ": "večeře"
+  },
+  {
+    "datum": "29.4.1999",
+    "jidlo": "polévka houbová, salát šopský",
+    "typ": "večeře"
+  },
+  {
+    "datum": "30.4.1999",
+    "jidlo": "studená večeře",
+    "typ": "oslava"
+  },
+  {
+    "datum": "1.5.1999",
+    "jidlo": "ryba přírodní, brambor",
+    "typ": "oběd"
+  },
+  {
+    "datum": "1.5.1999",
+    "jidlo": "buřtguláš",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.5.1999",
+    "jidlo": "rolka burgundská kuřecí, brambor",
+    "typ": "oběd"
+  },
+  {
+    "datum": "2.5.1999",
+    "jidlo": "polévka kudrnková, studená mísa",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.5.1999",
+    "jidlo": "CHINA, rýže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.5.1999",
+    "jidlo": "salát tlačenkový",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.5.1999",
+    "jidlo": "PIZZA šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.5.1999",
+    "jidlo": "plněné knedlíky se špenátem",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.5.1999",
+    "jidlo": "hamburger, salát bramborový",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.5.1999",
+    "jidlo": "china polévka, studený oběd",
+    "typ": "oběd"
+  },
+  {
+    "datum": "8.5.1999",
+    "jidlo": "China maso, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.5.1999",
+    "jidlo": "brynzové halušky",
+    "typ": "oběd"
+  },
+  {
+    "datum": "9.5.1999",
+    "jidlo": "ryba zapečená s bramborem",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.5.1999",
+    "jidlo": "těstoviny zapečené se špenátem",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.5.1999",
+    "jidlo": "nové brambory, česneková pomazánka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.5.1999",
+    "jidlo": "PIZZA šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.5.1999",
+    "jidlo": "řízky vepřové,brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.11.1999",
+    "jidlo": "China maso, zelenina",
+    "typ": "oslava"
+  },
+  {
+    "datum": "19.11.1999",
+    "jidlo": "CHINA, ryže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.11.1999",
+    "jidlo": "polévka dršťková, chleba",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.11.1999",
+    "jidlo": "kuře, nudle, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.11.1999",
+    "jidlo": "rizoto, okurka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.11.1999",
+    "jidlo": "hospoda dle vlastního výběru (KFC)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "25.11.1999",
+    "jidlo": "sekaná, bramborový salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.11.1999",
+    "jidlo": "maso vepřové, omáčka smetanová, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.11.1999",
+    "jidlo": "sýr smažený, brambory",
+    "typ": "oběd"
+  },
+  {
+    "datum": "28.11.1999",
+    "jidlo": "maso uzené, zeleninová omáčka, knedlík, obloha",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.11.1999",
+    "jidlo": "chléb arabský plněný masem a zeleninou",
+    "typ": "večeře"
+  },
+  {
+    "datum": "29.11.1999",
+    "jidlo": "maso telecí, smetanová omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.11.1999",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "30.11.1999",
+    "jidlo": "knedlík bramborový, cibulka se salámem, zelí",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.12.1999",
+    "jidlo": "PIZZA šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.12.1999",
+    "jidlo": "polévka dršťková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.12.1999",
+    "jidlo": "China maso, zelenina",
+    "typ": "oslava"
+  },
+  {
+    "datum": "4.12.1999",
+    "jidlo": "maso vepřové-segedínský guláš, knedlík",
+    "typ": "oslava"
+  },
+  {
+    "datum": "4.12.1999",
+    "jidlo": "polévka žampionová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.12.1999",
+    "jidlo": "MIKULÁŠ",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.12.1999",
+    "jidlo": "maso hovězí-guláš, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.12.1999",
+    "jidlo": "maso vepřové, špenát, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.12.1999",
+    "jidlo": "těstoviny-vrtule ,zelenina, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.12.1999",
+    "jidlo": "CHINA, rýže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.12.1999",
+    "jidlo": "polévka kudrnková kuřecí asijská",
+    "typ": "oběd"
+  },
+  {
+    "datum": "11.12.1999",
+    "jidlo": "sekaná, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.12.1999",
+    "jidlo": "maso vepřové, obalované, plněné nivou, brambor",
+    "typ": "oběd"
+  },
+  {
+    "datum": "12.12.1999",
+    "jidlo": "polévka žampionová",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.12.1999",
+    "jidlo": "knedlíky jahodové, tvrdý tvaroh",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.12.1999",
+    "jidlo": "špagety",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.12.1999",
+    "jidlo": "ryba s vejci, chleba, příloha",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.12.1999",
+    "jidlo": "těstoviny vrtule s porkem a nivou zapečené",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.1.2001",
+    "jidlo": "maso uzené, čočka",
+    "typ": "oběd"
+  },
+  {
+    "datum": "2.1.2001",
+    "jidlo": "špagety milánské",
+    "typ": "oběd"
+  },
+  {
+    "datum": "2.1.2001",
+    "jidlo": "polévka  kuřecí",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.1.2001",
+    "jidlo": "těstoviny-fleky, cikánská omáčka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.1.2001",
+    "jidlo": "polévka dršťková, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.1.2001",
+    "jidlo": "knedlík bramborový, špenát, uzenné maso",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.1.2001",
+    "jidlo": "polévka dršťková",
+    "typ": "oběd"
+  },
+  {
+    "datum": "6.1.2001",
+    "jidlo": "maso vepřové-segedínský guláš, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.4.2002",
+    "jidlo": "slepice na víně, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.4.2002",
+    "jidlo": "maso vepřové přírodní, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.5.2002",
+    "jidlo": "brambory s máslem",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.5.2002",
+    "jidlo": "knedlík špekový plněný, cibulka, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.5.2002",
+    "jidlo": "kuře na paprice, knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "16.3.2005",
+    "jidlo": "kuře prsa, koprová omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.3.2005",
+    "jidlo": "špagety, pasta Genovese, sýr",
+    "typ": "oběd"
+  },
+  {
+    "datum": "17.3.2005",
+    "jidlo": "PIZZA šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.3.2005",
+    "jidlo": "polévka  kuřecí",
+    "typ": "oběd"
+  },
+  {
+    "datum": "18.3.2005",
+    "jidlo": "SENDVIČ-TOUSTY",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.5.2002",
+    "jidlo": "ryba na páře, sýr, brambory, tatarka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.1.2006",
+    "jidlo": "uzené maso, čočka",
+    "typ": "oslava"
+  },
+  {
+    "datum": "2.1.2006",
+    "jidlo": "kaviár, vejce, šunk, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.1.2006",
+    "jidlo": "brambor, měkký tvaroh s česnekem a rozmarýnou",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.1.2006",
+    "jidlo": "vepřové maso, zelí, knedliky bramborové",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.1.2006",
+    "jidlo": "polévka houbová",
+    "typ": "oběd"
+  },
+  {
+    "datum": "5.1.2006",
+    "jidlo": "brokolice zapečená s tousty, sýr a vejce",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.1.2006",
+    "jidlo": "maso kuřecí marinovaná prsa, bašamel, nádivka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.1.2006",
+    "jidlo": "tlačenka salát,zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.1.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "8.1.2006",
+    "jidlo": "sýr s chlebem",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.1.2006",
+    "jidlo": "závin z lístkového těsta, zelí, uzenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.1.2006",
+    "jidlo": "maso hovězí,tatarský biftek, topinka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.1.2006",
+    "jidlo": "maso vepřové, přírodní krkovice, rajčata",
+    "typ": "oslava"
+  },
+  {
+    "datum": "12.1.2006",
+    "jidlo": "maso hovězí, guláš, brambory",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.1.2006",
+    "jidlo": "slepice na paprice, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.1.2006",
+    "jidlo": "slepice na paprice, knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "14.1.2006",
+    "jidlo": "tlačenka salát, zelenina, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.1.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "15.1.2006",
+    "jidlo": "studená večeře",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.1.2006",
+    "jidlo": "polévka dršťková, chleba",
+    "typ": "oběd"
+  },
+  {
+    "datum": "16.1.2006",
+    "jidlo": "těstoviny zapečené, porek, rajčata, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.1.2006",
+    "jidlo": "klobása vinná, brambory, sálát 1000ostrovů",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.1.2006",
+    "jidlo": "Pizza čtyř sýrů",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.1.2006",
+    "jidlo": "brambory, rajčata, okurka, zakysaná smetana",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.1.2006",
+    "jidlo": "krůtí stehna, paprika, porek, zakysaná smetana, rýže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.1.2006",
+    "jidlo": "sekaná, kapusta, vejci, brambory kaše",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.1.2006",
+    "jidlo": "tresčí játra, obloha,  chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.1.2006",
+    "jidlo": "Boloňské špagety",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.1.2006",
+    "jidlo": "Špekové knedlíky, tymián, chilli, špenát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.1.2006",
+    "jidlo": "tresčí játra, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.1.2006",
+    "jidlo": "těstoviny-vrtule ,zelenina, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.1.2006",
+    "jidlo": "pizza Margarita",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.1.2006",
+    "jidlo": "ryba hejk na černém másle, nádivka",
+    "typ": "oběd"
+  },
+  {
+    "datum": "28.1.2006",
+    "jidlo": "tlačenka salát, zelenina, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "29.1.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "večeře"
+  },
+  {
+    "datum": "30.1.2006",
+    "jidlo": "sekaná, brambory kaše, obloha",
+    "typ": "večeře"
+  },
+  {
+    "datum": "31.1.2006",
+    "jidlo": "krůtí maso, zakysaná smetana, pepř, paprika, provensálské koření, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.2.2006",
+    "jidlo": "pizza Margarita",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.2.2006",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.2.2006",
+    "jidlo": "krůtí stehna, paprika, porek, zakysaná smetana, knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "3.2.2006",
+    "jidlo": "polévka drožďová",
+    "typ": "oběd"
+  },
+  {
+    "datum": "3.2.2006",
+    "jidlo": "knedlík brambory, anglická slanina, cibule, (Malvína)",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.2.2006",
+    "jidlo": "salát brambory, sekaná",
+    "typ": "oběd"
+  },
+  {
+    "datum": "4.2.2006",
+    "jidlo": "tlačenka salát, zelenina, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.2.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "5.2.2006",
+    "jidlo": "chleba, cibule, salám",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.2.2006",
+    "jidlo": "rizoto, brokolice",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.2.2006",
+    "jidlo": "špagety, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.2.2006",
+    "jidlo": "slepičí polévka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.2.2006",
+    "jidlo": "palačinky, pórek, (Malvína)",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.2.2006",
+    "jidlo": "krůta polévka, vejce",
+    "typ": "oběd"
+  },
+  {
+    "datum": "10.2.2006",
+    "jidlo": "krůta, feferonky, smetana, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.2.2006",
+    "jidlo": "brambory kaše, pečený bůček",
+    "typ": "oslava"
+  },
+  {
+    "datum": "11.2.2006",
+    "jidlo": "salát tlačenka, okurka, cibule, rajčata, kapie, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.2.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "12.2.2006",
+    "jidlo": "krůta, feferonky, smetana, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.2.2006",
+    "jidlo": "brambory polévka, houby, chleba",
+    "typ": "oběd"
+  },
+  {
+    "datum": "13.2.2006",
+    "jidlo": "maso vepřové, řízek smažený, hranolky, tatarská omáčka, okurka salát (Kryštof)",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.2.2006",
+    "jidlo": "suvlaki, gyros, pita chléba, tzaziki, (Valentyn-řecká teverna), camembert, francouzský bar",
+    "typ": "oslava"
+  },
+  {
+    "datum": "17.2.2006",
+    "jidlo": "ledvinky, slanina, smetana, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.2.2006",
+    "jidlo": "krůta, brambory, kapie",
+    "typ": "oběd"
+  },
+  {
+    "datum": "18.2.2006",
+    "jidlo": "tlačenka salát, zelenina, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.2.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "20.2.2006",
+    "jidlo": "těstoviny zapečené, maso, vejce, zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.2.2006",
+    "jidlo": "koláč JANA, (Malvína)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.2.2006",
+    "jidlo": "PIZZA šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.2.2006",
+    "jidlo": "uzenná makrela, cibule, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.2.2006",
+    "jidlo": "salát MIXED, ledový salát, vejce, surimi, italský dresing, rajčata, okurka, jarní cibule, kapie",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.2.2006",
+    "jidlo": "maso vepřové, krkovice, česnek, oliva olej, cibule, rozmarýn, smetana, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.2.2006",
+    "jidlo": "maso hovězí, dušená mrkev, brambor",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.2.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "27.2.2006",
+    "jidlo": "polévka hovězí, játra knedlík, chleba",
+    "typ": "oběd"
+  },
+  {
+    "datum": "27.2.2006",
+    "jidlo": "čočka, cibule, česnek, majoránka, paprika klobása, vejce volské oko",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.2.2006",
+    "jidlo": "uzenné maso, špenát, chlupatý knedlík, cibule",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.3.2006",
+    "jidlo": "PIZZA šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.3.2006",
+    "jidlo": "brambory francouzské, okurka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.3.2006",
+    "jidlo": "fondue, maso kuřecí, vepřové, krůtí, sýr, žampiony, niva, omáčka avokádo, česnek, kapie, rajčata, okurky, bagety",
+    "typ": "oslava"
+  },
+  {
+    "datum": "4.3.2006",
+    "jidlo": "maso vepřové, krůta, kuře, segedinský guláš, knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "4.3.2006",
+    "jidlo": "pizza 4 sýry",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.3.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "5.3.2006",
+    "jidlo": "polévka kuře",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.3.2006",
+    "jidlo": "rohlík, šunka, sýr Madeland, mandarinka",
+    "typ": "oběd"
+  },
+  {
+    "datum": "6.3.2006",
+    "jidlo": "smažený hermelín, karbanátek, brambory, okurka, rajče, kapie salát",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.3.2006",
+    "jidlo": "houska, šunka, sýr Madeland, banán, horalka",
+    "typ": "oběd"
+  },
+  {
+    "datum": "7.3.2006",
+    "jidlo": "pizza 4 sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.3.2006",
+    "jidlo": "houska, šunka, sýr, pomeranč",
+    "typ": "oběd"
+  },
+  {
+    "datum": "8.3.2006",
+    "jidlo": "krůta maso, hranolky",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.3.2006",
+    "jidlo": "houska, šunka, sýr Hermelín, mandarinka",
+    "typ": "oběd"
+  },
+  {
+    "datum": "9.3.2006",
+    "jidlo": "uzenné maso, brambory kaše",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.3.2006",
+    "jidlo": "bageta, uherský salám, sýr, palivec, mandarinka, jablko",
+    "typ": "oběd"
+  },
+  {
+    "datum": "10.3.2006",
+    "jidlo": "plněná paprika, mleté maso, rýže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.3.2006",
+    "jidlo": "špenát, brambory knedlík",
+    "typ": "oběd"
+  },
+  {
+    "datum": "11.3.2006",
+    "jidlo": "tlačenka salát, zelenina, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.3.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "13.3.2006",
+    "jidlo": "brambory francouzské, okurka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.3.2006",
+    "jidlo": "brambory francouzské, okurka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.3.2006",
+    "jidlo": "maso vepřové-segedinský guláš, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.3.2006",
+    "jidlo": "sekaná, brambory kaše, obloha",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.3.2006",
+    "jidlo": "špagety milánské",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.3.2006",
+    "jidlo": "vepřové maso, zelí, knedliky bramborové",
+    "typ": "oběd"
+  },
+  {
+    "datum": "18.3.2006",
+    "jidlo": "tlačenka salát, zelenina, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.3.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "20.3.2006",
+    "jidlo": "pizza 4 sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.3.2006",
+    "jidlo": "maso vepřové, přírodní krkovice, rajčata",
+    "typ": "večeře"
+  },
+  {
+    "datum": "22.3.2006",
+    "jidlo": "lasagne, maso mleté, mozarella, rajčata",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.3.2006",
+    "jidlo": "hermelín smažený, brambory, tatarská omáčka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.3.2006",
+    "jidlo": "Boloňské špagety",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.3.2006",
+    "jidlo": "maso vepřové - řízky, bramborový salát",
+    "typ": "oběd"
+  },
+  {
+    "datum": "25.3.2006",
+    "jidlo": "tlačenka salát,zelenina",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.3.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "26.3.2006",
+    "jidlo": "co dá lednice?",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.3.2006",
+    "jidlo": "těstoviny zapečené, porek, rajčata, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.3.2006",
+    "jidlo": "rizoto, brokolice",
+    "typ": "večeře"
+  },
+  {
+    "datum": "29.3.2006",
+    "jidlo": "maso vepřové, přírodní krkovice, rajčata",
+    "typ": "večeře"
+  },
+  {
+    "datum": "30.3.2006",
+    "jidlo": "buřtguláš",
+    "typ": "večeře"
+  },
+  {
+    "datum": "31.3.2006",
+    "jidlo": "maso vepřové, omáčka se šalvějí, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.4.2006",
+    "jidlo": "brambory nové, tvaroh, balkánský sýr, bazalka, česnek, zelí",
+    "typ": "oběd"
+  },
+  {
+    "datum": "1.4.2006",
+    "jidlo": "tlačenka salát, zelenina, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.4.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "2.4.2006",
+    "jidlo": "co dá lednice?",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.4.2006",
+    "jidlo": "chleba zapečený, salám, sýr, cibule, česnek",
+    "typ": "večeře"
+  },
+  {
+    "datum": "3.4.2006",
+    "jidlo": "maso krůta, stehenní řízky, kapie, cibule, okurka, rajčata, bageta",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.4.2006",
+    "jidlo": "těstoviny, bešamel, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.4.2006",
+    "jidlo": "PIZZA šunková",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.4.2006",
+    "jidlo": "ledvinky, šalvěj, rýže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.4.2006",
+    "jidlo": "bramborák, zelí, rajčata (Kryštof)",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.4.2006",
+    "jidlo": "čočka, vejce",
+    "typ": "oběd"
+  },
+  {
+    "datum": "8.4.2006",
+    "jidlo": "ledvinky, šalvěj, rýže",
+    "typ": "večeře"
+  },
+  {
+    "datum": "9.4.2006",
+    "jidlo": "kuře pečené,  brambory,",
+    "typ": "oběd"
+  },
+  {
+    "datum": "9.4.2006",
+    "jidlo": "kuře polévka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "10.4.2006",
+    "jidlo": "pizza 4 sýry",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.4.2006",
+    "jidlo": "krůta maso, rojaská omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "11.4.2006",
+    "jidlo": "čočka polévka",
+    "typ": "oběd"
+  },
+  {
+    "datum": "12.4.2006",
+    "jidlo": "torteliny, sýr, maso mleté, parmezán omáčka",
+    "typ": "večeře"
+  },
+  {
+    "datum": "13.4.2006",
+    "jidlo": "smažený řízek, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "14.4.2006",
+    "jidlo": "mexické placky Tortillas, omáčka Tortillas, krůta maso",
+    "typ": "večeře"
+  },
+  {
+    "datum": "15.4.2006",
+    "jidlo": "salát, brambory, sekaná",
+    "typ": "oběd"
+  },
+  {
+    "datum": "15.4.2006",
+    "jidlo": "bramborák (Plzeň)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "15.4.2006",
+    "jidlo": "tlačenka salát, zelenina, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.4.2006",
+    "jidlo": "polévka  kuřecí",
+    "typ": "oběd"
+  },
+  {
+    "datum": "16.4.2006",
+    "jidlo": "chlupatý knedlík, zelí, maso vepřové (Marcela),",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.4.2006",
+    "jidlo": "kuře, nádivka, ananas (velikonoce)",
+    "typ": "oběd"
+  },
+  {
+    "datum": "17.4.2006",
+    "jidlo": "vejce salát, chleba (velikonoce)",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.4.2006",
+    "jidlo": "ledvinky, slanina, smetana, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.4.2006",
+    "jidlo": "těstoviny, bešamel, sýr",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.4.2006",
+    "jidlo": "vepřové maso bůček pečená nasívaná roláda, slanina, vejce natvrdo, hořčice, okurky, slanina anglická, budapešť klobása, brambory knedlík, zelí",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.4.2006",
+    "jidlo": "krůta maso, svíčková omáčka, knedlík",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.4.2006",
+    "jidlo": "čočka, klobása",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.4.2006",
+    "jidlo": "kuře pečené, americké brambory, ananas",
+    "typ": "oběd"
+  },
+  {
+    "datum": "22.4.2006",
+    "jidlo": "klobása, chleba",
+    "typ": "oběd"
+  },
+  {
+    "datum": "23.2.2019",
+    "jidlo": "vepřový řízek, brambory",
+    "typ": "oběd"
+  },
+  {
+    "datum": "22.2.2019",
+    "jidlo": "jatrová paštika s brusinkami, chleba",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.2.2019",
+    "jidlo": "kuře, těstoviny",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.2.2019",
+    "jidlo": "kuře, těstoviny",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.2.2019",
+    "jidlo": "MASO-vepřové, BRAMBORY, ŘÍZEK",
+    "typ": "oběd"
+  },
+  {
+    "datum": "22.2.2019",
+    "jidlo": "PAŠTIKA-játrová-s-brusinkami, CHLEBA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.2.2019",
+    "jidlo": "MASO-kuřecí, TĚSTOVINY, pečené-celé-KUŘE",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.2.2019",
+    "jidlo": "MASO-kuřecí, TĚSTOVINY",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.2.2019",
+    "jidlo": "MASO-vepřové, CHLEBA, ŘÍZEK",
+    "typ": "večeře"
+  },
+  {
+    "datum": "24.2.2019",
+    "jidlo": "MASO-kuřecí, BRAMBORY, ZELENINA-SALÁT, pečená-spodní-stehna",
+    "typ": "oběd"
+  },
+  {
+    "datum": "24.2.2019",
+    "jidlo": "UZENINA-klobása, ZELENINA, CHLEBA, LEČO",
+    "typ": "večeře"
+  },
+  {
+    "datum": "25.2.2019",
+    "jidlo": "UZENINA-klobása, TĚSTOVINY, LEČO",
+    "typ": "oběd"
+  },
+  {
+    "datum": "26.2.2019",
+    "jidlo": "MASO-kuřecí, SMETANA, RÝŽE, kuřecí-srdce",
+    "typ": "večeře"
+  },
+  {
+    "datum": "26.2.2019",
+    "jidlo": "zmrzlina-COPPA-CABANA",
+    "typ": "oběd"
+  },
+  {
+    "datum": "27.2.2019",
+    "jidlo": "MASO-kuřecí, SMETANA, RÝŽE, kuřecí-srdce",
+    "typ": "oběd"
+  },
+  {
+    "datum": "28.2.2019",
+    "jidlo": "UZENINA-klobása, těstoviny, LEČO",
+    "typ": "večeře"
+  },
+  {
+    "datum": "28.2.2019",
+    "jidlo": "BRAMBORY, BRAMBORÁK",
+    "typ": "oběd"
+  },
+  {
+    "datum": "25.2.2019",
+    "jidlo": "ČOKOLÁDA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "27.2.2019",
+    "jidlo": "UZENINA-klobása, TĚSTOVINY, LEČO",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.3.2019",
+    "jidlo": "MASO-kuřecí, SMETANA, RÝŽE, kuřecí-srdce",
+    "typ": "oběd"
+  },
+  {
+    "datum": "3.3.2019",
+    "jidlo": "MASO-kuřecí, CHLEBA, pečené-celé-KUŘE",
+    "typ": "oběd"
+  },
+  {
+    "datum": "2.3.2019",
+    "jidlo": "PALAČINKY, PÓREK",
+    "typ": "oběd"
+  },
+  {
+    "datum": "2.3.2019",
+    "jidlo": "MASO-vepřové, CHLEBA, CIBULE",
+    "typ": "večeře"
+  },
+  {
+    "datum": "4.3.2019",
+    "jidlo": "MASO-vepřové, CHLEBA, CIBULE",
+    "typ": "oběd"
+  },
+  {
+    "datum": "4.3.2019",
+    "jidlo": "KLOBÁSA, HRÁCH",
+    "typ": "večeře"
+  },
+  {
+    "datum": "5.3.2019",
+    "jidlo": "KLOBÁSA, HRÁCH",
+    "typ": "oběd"
+  },
+  {
+    "datum": "6.3.2019",
+    "jidlo": "CHLEBA, ČESNEK, ZELENINA-salát, ZELÍ",
+    "typ": "večeře"
+  },
+  {
+    "datum": "6.3.2019",
+    "jidlo": "KLOBÁSA, HRÁCH",
+    "typ": "oběd"
+  },
+  {
+    "datum": "6.3.2019",
+    "jidlo": "BRAMBORY, HRANOLKY",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.3.2019",
+    "jidlo": "MASO-kuřecí, SMETANA, RÝŽE, kuřecí-srdce",
+    "typ": "večeře"
+  },
+  {
+    "datum": "2.3.2019",
+    "jidlo": "MASO-kuřecí, SMETANA, RÝŽE, kuřecí-srdce",
+    "typ": "oběd"
+  },
+  {
+    "datum": "7.3.2019",
+    "jidlo": "KLOBÁSA, HRÁCH",
+    "typ": "večeře"
+  },
+  {
+    "datum": "7.3.2019",
+    "jidlo": "BRAMBORY, FLORA",
+    "typ": "oběd"
+  },
+  {
+    "datum": "8.3.2019",
+    "jidlo": "MASO-kuřecí, JÁTRA, BRAMBORY",
+    "typ": "večeře"
+  },
+  {
+    "datum": "8.3.2019",
+    "jidlo": "zmrzlina-COPPA-CABANA",
+    "typ": "oběd"
+  },
+  {
+    "datum": "11.3.2019",
+    "jidlo": "MASO-vepřové, ŠPENÁT, GNOCHI",
+    "typ": "večeře"
+  },
+  {
+    "datum": "12.3.2019",
+    "jidlo": "MASO-vepřové, SEKANÁ, SALÁT-bramborový",
+    "typ": "oběd"
+  },
+  {
+    "datum": "13.3.2019",
+    "jidlo": "MASO-vepřové, SEKANÁ, SALÁT-bramborový",
+    "typ": "večeře"
+  },
+  {
+    "datum": "17.3.2019",
+    "jidlo": "MASO-kuřecí, FENYKL, pečené-celé-KUŘE",
+    "typ": "oběd"
+  },
+  {
+    "datum": "16.3.2019",
+    "jidlo": "MASO-vepřové, TĚSTOVINY, CELER",
+    "typ": "oběd"
+  },
+  {
+    "datum": "15.3.2019",
+    "jidlo": "MASO-vepřové, TĚSTOVINY, CELER",
+    "typ": "večeře"
+  },
+  {
+    "datum": "18.3.2019",
+    "jidlo": "MASO-vepřové, TĚSTOVINY, GULÁŠ  SZEGEDINSKÝ",
+    "typ": "oběd"
+  },
+  {
+    "datum": "18.3.2019",
+    "jidlo": "MASO-kuřecí, TLAČENKA, CHLEBA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "19.3.2019",
+    "jidlo": "MASO-vepřové, TĚSTOVINY, GULÁŠ  SZEGEDINSKÝ",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.3.2019",
+    "jidlo": "VEJCE, CIBULKA",
+    "typ": "oběd"
+  },
+  {
+    "datum": "20.3.2019",
+    "jidlo": "MASO-vepřové, KNEDLIK, GULÁŠ  SZEGEDINSKÝ",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.3.2019",
+    "jidlo": "CHILLI-CON-CARNE, FAZOLE, KLOBÁSA",
+    "typ": "oběd"
+  },
+  {
+    "datum": "21.3.2019",
+    "jidlo": "RYBÍ-MASO, CIBULE, RYBIČKY-KONZERVA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "16.6.2019",
+    "jidlo": "MASO-kuřecí, BRAMBORY, ZELENINA-SALÁT, KUŘE CELÉ",
+    "typ": "oběd"
+  },
+  {
+    "datum": "19.6.2019",
+    "jidlo": "SÝR AMŽENY, BRAMBOR, TATASKÁ OMÁČKA, ZELENINA SALÁT",
+    "typ": "večeře"
+  },
+  {
+    "datum": "20.6.2019",
+    "jidlo": "KVĚTÁK SMAŽENÝ, BRAMBOR, TATARSKÁ OMÁČKA, ZELENINA SALÁT",
+    "typ": "večeře"
+  },
+  {
+    "datum": "23.7.2019",
+    "jidlo": "PALAČINKY, PÓREK",
+    "typ": "večeře"
+  },
+  {
+    "datum": "21.7.2019",
+    "jidlo": "MASO-kuřecí, TĚSTOVINY, pečené-2x1/4-KUŘE, RYÝE",
+    "typ": "oběd"
+  },
+  {
+    "datum": "26.7.2019",
+    "jidlo": "FAZOLKY, BRAMBOR, SMETANOVÁ OMÁČKA, NIVA",
+    "typ": "večeře"
+  },
+  {
+    "datum": "1.4.2021",
+    "jidlo": "KUŘECÍ MASO, FAZOLKY NA SMETANĚ",
+    "typ": "oběd"
+  },
+  {
+    "datum": "3.4.2021",
+    "jidlo": "KUŘE-smažený řízek, brambor, salát",
+    "typ": "oběd"
+  },
+  {
+    "datum": "4.4.2021",
+    "jidlo": "RYBA- Pstruh pečený, brambor, salát",
+    "typ": "oběd"
+  },
+  {
+    "datum": "5.4.2021",
+    "jidlo": "MLETÉ MASO -ražniči, brambor, salát",
+    "typ": "oběd"
+  },
+  {
+    "datum": "6.4.2021",
+    "jidlo": "RISOTO, salát zelenina",
+    "typ": "oběd"
+  },
+  {
+    "datum": "7.4.2021",
+    "jidlo": "RISOTO, salát zelenina",
+    "typ": "oběd"
+  },
+  {
+    "datum": "2.4.2021",
+    "jidlo": "KUŘECÍ MASO, FAZOLKY NA SMETANĚ",
+    "typ": "oběd"
+  },
+  {
+    "datum": "14.5.2021",
+    "jidlo": "SÝR SMAŽENÝ, BRAMBOR, TATARSKÁ OMÁČKA",
+    "typ": "oběd"
+  },
+  {
+    "datum": "14.5.2021",
+    "jidlo": "SÝR SMAŽENÝ, BRAMBOR, TATARSKÁ OMÁČKA",
+    "typ": "oběd"
+  }
+]
