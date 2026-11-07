@@ -238,6 +238,24 @@ html, body {
     margin: 10px 0;
 }
 
+/* Highlight & Search Results */
+.match-highlight {
+    background-color: var(--dos-yellow);
+    color: var(--dos-black);
+    font-weight: bold;
+    padding: 1px 3px;
+    border-radius: 2px;
+}
+
+.search-result-snippet {
+    font-size: 13px;
+    color: var(--dos-grey);
+    margin-top: 3px;
+    padding-left: 10px;
+    line-height: 1.4;
+    border-left: 2px solid var(--dos-cyan);
+}
+
 /* Touch controls on mobile */
 #touch-controls {
     display: none;
